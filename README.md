@@ -244,6 +244,3 @@ JWT_TP3/
 - Vérifiez le mapper dans Keycloak (claim `roles`)
 - Vérifiez les logs du backend pour voir les authorities
 
-## 📄 Licence
-
-Projet éducatif - Université
